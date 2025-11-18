@@ -1,4 +1,3 @@
-```md
 # Task Manager Flutter Application
 
 A modern, feature-rich task management application built with Flutter, implementing Clean Architecture principles and BLoC state management pattern.
