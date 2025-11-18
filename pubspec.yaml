@@ -1,0 +1,40 @@
+name: task_manager_app
+description: A Flutter MVVM Pattern project with BLoC (Cubit)
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+
+  # Database
+  drift: ^2.14.1
+  sqlite3_flutter_libs: ^0.5.18
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  file_picker: ^10.3.6
+
+  # Utilities
+  dartz: ^0.10.1
+  rxdart: ^0.27.7
+  intl: ^0.18.1
+  get_it: ^7.6.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.10.2
+  drift_dev: ^2.14.1
+
+flutter:
+  uses-material-design: true
